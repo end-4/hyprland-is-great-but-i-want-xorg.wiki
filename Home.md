@@ -4,6 +4,13 @@
 
 # Dispatcher list
 ```
-relativeworkspace - move to relative workspace - DIRECTION: '+' for right, '-' for left
 movetorelativeworkspace - self-explanatory - DIRECTION: '+' for right, '-' for left
+```
+
+<p align="center">
+-=-=-=- Notes of changed stuff -=-=-=-
+</p>
+# Dispatcher changes
+```
+splitratio: can now specify speed
 ```
